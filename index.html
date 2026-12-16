@@ -1103,7 +1103,7 @@ function updBar(go) {
   if ($('updbar')) return;
   const d = document.createElement('div'); d.id = 'updbar';
   d.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#0b7a5a;color:#fff;padding:10px 16px;font-size:15px;display:flex;gap:12px;align-items:center;flex-wrap:wrap';
-  d.innerHTML = '<span>新しい版を入れました（記録はそのままです）。次に開いたときから新しい版になります。</span><button id="updgo">今すぐ切り替える</button><button id="updno">あとで</button>';
+  d.innerHTML = '<span>新しい版を入れました（記録はそのままです）。次に開いたときから新しい版になります。</span><button id="updgo" style="color:#0b7a5a;background:#fff;font-weight:bold">今すぐ切り替える</button><button id="updno" style="color:#0b7a5a;background:#fff">あとで</button>';
   document.body.appendChild(d);
   $('updgo').onclick = go; $('updno').onclick = () => d.remove();
 }
